@@ -448,6 +448,34 @@ Et0/0              1   150 3414      Y   Backup  192.168.1.2     192.168.1.1
 
 ---
 
+## 📸 Screenshots
+
+**R2 VRRP**
+
+![R2 VRRP](01-r2-vrrp.png)
+
+**R3 VRRP**
+
+![R3 VRRP](02-r3-vrrp.png)
+
+**R3 VRRP**
+
+![R3 VRRP](03-r3-vrrp.png)
+
+**R3 VRRP OSPF neighbor**
+
+![R3 VRRP OSPF neighbor](04-r3-vrrp-ospf-neighbor.png)
+
+**R2 VRRP**
+
+![R2 VRRP](05-r2-vrrp.png)
+
+**R3 VRRP**
+
+![R3 VRRP](06-r3-vrrp.png)
+
+---
+
 ## 👤 Author
 
 <div align="center">
